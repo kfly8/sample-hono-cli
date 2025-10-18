@@ -1,10 +1,7 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npm install)",
-      "Bash(hono request -P / src/index.ts)",
-      "Bash(hono request -P /todos src/index.ts)",
-      "Bash(hono request -P /todos -X POST -d '{\"\"title\"\":\"\"Buy groceries\"\"}' src/index.ts)"
+      "Bash(npm install -D vitest @vitest/ui)"
     ],
     "deny": [],
     "ask": []
