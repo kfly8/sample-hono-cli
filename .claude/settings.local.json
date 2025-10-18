@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(hono request -P / src/index.ts)",
+      "Bash(hono request -P /todos src/index.ts)",
+      "Bash(hono request -P /todos -X POST -d '{\"\"title\"\":\"\"Buy groceries\"\"}' src/index.ts)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
